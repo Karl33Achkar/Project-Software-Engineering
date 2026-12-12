@@ -1,0 +1,59 @@
+1) HelpDesk Pro – Requirements Elicitation Interview
+
+Interviewee: Mario Tannous, member of the IT staff at USEK.
+Interviewers: Karl Achkar and Norman Saadeh.
+Type: semi-structured interview with closed and open questions.
+
+This interview is described in Section 4 of the SRDD (Table 6 lists the questions and Table 7 the findings). USEK is larger than our target companies, but the situation Mario described (requests by Teams, e-mail and phone, no ticketing tool and an Excel inventory) is the one HelpDesk Pro addresses.
+
+2) Questions and answers
+
+Q1. How do employees contact you today when something breaks? How many requests per week?
+
+Requests reach IT through Microsoft Teams messages, e-mails, phone calls and employees walking to the IT office, so there is no single channel. About 25 to 35 requests arrive per week. (Finding F1)
+
+Q2. How do you decide what to fix first? Are some problems always urgent?
+
+Priority depends on impact and urgency: problems that affect several employees or stop essential work come first. Network outages, server problems and security incidents are always urgent, while minor software issues and individual requests come later. (Finding F2)
+
+Q3. Which problems come back most often? Do you keep any record of them?
+
+The most frequent problems are password resets, printer and network connectivity, software installation and Microsoft Office issues. Some records exist in e-mails and spreadsheets, but they are not centralised or kept up to date. (Finding F3)
+
+Q4. Do you keep an inventory of laptops, printers and licences? Where, and how up to date?
+
+An Excel inventory exists with device names, serial numbers, assigned employees and software licences, but it is often updated late when equipment is replaced or reassigned. (Finding F4)
+
+Q5. How long is acceptable for a first response and for a fix, for urgent and for normal problems?
+
+For urgent problems, a first response within 15 to 30 minutes and a fix within 2 to 4 hours. For normal requests, a first response within 2 to 4 working hours and a fix within 1 to 2 business days. (Finding F5)
+
+Q6. If there are several technicians, how is the work shared today?
+
+Q7. Would automatic assignment by workload be acceptable, or should it depend on skills?
+
+Mario answered these two questions together. Automatic assignment is welcome, but it must consider the technician's skills and availability as well as the workload: a network problem should not go to someone without network experience. (Finding F6)
+
+Q8. What information do you most often lack when you receive a request?
+
+Requests often lack details: the device involved, the error message or a screenshot, when the problem started and how many people are affected. Some requests only say "the computer is not working". (Finding F7)
+
+Q9. What would your manager want to know about your work every month?
+
+Monthly figures: requests received and resolved, average response and resolution times, unresolved and overdue requests, the most frequent problems, and the workload and performance of each technician. (Finding F8)
+
+Q10. Which tools do you already use (Microsoft 365, Google Workspace, others)?
+
+USEK IT mainly uses Microsoft 365 (Outlook, Teams, Excel and SharePoint), and Excel is also used to track equipment and licences. There is no dedicated IT service management tool, so much of the support process is handled manually. (Finding F9)
+
+3) How the answers changed the requirements
+
+- F1: UR-1, FR-04, FR-07 and NFR-04, plus the Teams integration planned in Section 15.
+- F2: FR-04 (impact field, Network and Security categories), FR-08 and FR-17 to FR-19.
+- F3: FR-04 (categories), FR-06, FR-13, FR-27 and FR-29.
+- F4: FR-23 to FR-26.
+- F5: FR-17 to FR-19 and the default SLA targets in Table 11.
+- F6: FR-03 (technician skills), FR-09 to FR-11 and the Strategy pattern in Section 11.2.
+- F7: FR-04, FR-05, FR-14 and FR-25.
+- F8: FR-29 and FR-31.
+- F9: FR-01, FR-07 and NFR-17.
